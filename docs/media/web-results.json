@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "source": "Reported experiments; recorded 10,000-call timing measurements",
+  "selection": "Main benchmark recipes. RoboTwin averages Clean and Randomized. Latency uses separate synchronized measurements.",
+  "success": [
+    {
+      "method": "FlowMatching",
+      "calls": 10,
+      "robotwin_clean": 91.82,
+      "robotwin_randomized": 90.7,
+      "robotwin_average": 91.26,
+      "libero": 93.48,
+      "franka": 89.5
+    },
+    {
+      "method": "Endpoint FM",
+      "calls": 1,
+      "robotwin_clean": 89.91,
+      "robotwin_randomized": 87.88,
+      "robotwin_average": 88.89,
+      "libero": 90.18,
+      "franka": null
+    },
+    {
+      "method": "MeanFlow",
+      "calls": 1,
+      "robotwin_clean": 79.3,
+      "robotwin_randomized": 78.97,
+      "robotwin_average": 79.14,
+      "libero": 94.65,
+      "franka": null
+    },
+    {
+      "method": "DirectAct",
+      "calls": 1,
+      "robotwin_clean": 91.58,
+      "robotwin_randomized": 90.48,
+      "robotwin_average": 91.03,
+      "libero": 94.15,
+      "franka": 88.5
+    }
+  ],
+  "latency": [
+    {
+      "setting": "RoboTwin",
+      "model": "Fast-WAM",
+      "hardware": "A100",
+      "fm_full_ms": 144.29753065072,
+      "directact_full_ms": 72.78874933253974,
+      "fm_expert_ms": 73.66413044752554,
+      "directact_expert_ms": 7.969368772860617,
+      "directact_checkpoint": "fastwam_robotwin_directact_huber"
+    },
+    {
+      "setting": "Franka",
+      "model": "Fast-WAM",
+      "hardware": "RTX 5090",
+      "fm_full_ms": 87.63274686326622,
+      "directact_full_ms": 44.89491773430782,
+      "fm_expert_ms": 47.883141294,
+      "directact_expert_ms": 5.0558984456,
+      "directact_checkpoint": "fastwam_franka_directact"
+    },
+    {
+      "setting": "LIBERO",
+      "model": "π-style VLA",
+      "hardware": "A100",
+      "fm_full_ms": 79.24419756596907,
+      "directact_full_ms": 66.4134147649631,
+      "fm_expert_ms": 26.17664657458663,
+      "directact_expert_ms": 3.382978930603713,
+      "directact_checkpoint": "pi_vla_libero_directact_huber"
+    }
+  ],
+  "success_recipe_ids": {
+    "robotwin": {
+      "DirectAct": "fastwam_robotwin_directact_huber",
+      "Endpoint FM": "fastwam_robotwin_endpoint_fm_huber"
+    },
+    "libero": {
+      "DirectAct": "pi_vla_libero_directact_huber",
+      "Endpoint FM": "pi_vla_libero_endpoint_fm_huber"
+    }
+  },
+  "timing_protocol": "Mean of 10,000 synchronized serial batch-one calls, after warmup. Expert-only calls cache conditions; they are not an additive breakdown of full-policy latency.",
+  "fm_integration_ablation": {
+    "benchmark": "RoboTwin",
+    "source": "Reported RoboTwin integration-step evaluation",
+    "steps": [
+      1,
+      2,
+      4,
+      8,
+      10
+    ],
+    "average_success": [
+      79.06,
+      88.73,
+      90.61,
+      90.91,
+      91.26
+    ],
+    "animation_use": "Relative fill easing only. Final result labels remain fixed; no intermediate LIBERO or Franka measurements are implied."
+  },
+  "training_cost": [
+    {
+      "setting": "Fast-WAM / RoboTwin",
+      "hardware": "TPU v5e-64",
+      "flow_matching": 3.196,
+      "meanflow": 3.607,
+      "directact": 3.195,
+      "endpoint_fm": 3.194
+    },
+    {
+      "setting": "π-style VLA / LIBERO",
+      "hardware": "TPU v4-32",
+      "flow_matching": 2.324,
+      "meanflow": 3.771,
+      "directact": 2.3,
+      "endpoint_fm": 2.299
+    }
+  ],
+  "franka_tasks": [
+    {
+      "id": "flip",
+      "name": "Bracket flipping",
+      "fm": 37,
+      "directact": 43,
+      "total": 50,
+      "group": "grasping",
+      "video_seconds": 16
+    },
+    {
+      "id": "load",
+      "name": "Basket loading",
+      "fm": 42,
+      "directact": 45,
+      "total": 50,
+      "group": "grasping",
+      "video_seconds": 66
+    },
+    {
+      "id": "insert",
+      "name": "Cylinder insertion",
+      "fm": 50,
+      "directact": 41,
+      "total": 50,
+      "group": "alignment",
+      "video_seconds": 44
+    },
+    {
+      "id": "stack",
+      "name": "Block stacking",
+      "fm": 50,
+      "directact": 48,
+      "total": 50,
+      "group": "alignment",
+      "video_seconds": 100
+    }
+  ],
+  "learning_highlight": {
+    "benchmark": "Fast-WAM / RoboTwin",
+    "updates": 15000,
+    "flow_matching": 83.52,
+    "directact": 88.24,
+    "condition": "Clean, 33 episodes per task"
+  },
+  "evidence_source": "Reported experiments",
+  "measurement_id_scope": "Historical measurement identities retained for provenance; runtime defaults are in configs/checkpoints.json."
+}

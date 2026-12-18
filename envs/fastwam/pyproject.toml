@@ -1,0 +1,33 @@
+[project]
+name = "directact-fastwam-runtime"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "directact-common", "directact-fastwam",
+  "jax==0.11.0", "flax==0.12.8", "optax==0.2.8",
+  "orbax-checkpoint==0.12.1", "numpy==2.5.1",
+  "pyyaml>=6.0", "gcsfs>=2024.6.0", "google-cloud-storage>=2.19",
+  "simplejpeg>=1.7", "av==15.1.0", "pillow>=10.0",
+  "scipy>=1.13", "tokenizers>=0.20", "ftfy>=6.3",
+  "huggingface-hub>=0.25.0",
+]
+
+[project.optional-dependencies]
+tpu = ["jax[tpu]==0.11.0"]
+cuda = ["jax[cuda12]==0.11.0"]
+text = ["torch==2.13.0", "transformers==5.14.1", "sentencepiece>=0.2.0"]
+convert = ["torch==2.13.0", "transformers==5.14.1", "diffusers>=0.33.1", "safetensors>=0.4.5"]
+
+[tool.uv]
+package = false
+conflicts = [[{extra = "tpu"}, {extra = "cuda"}]]
+
+[tool.uv.sources]
+directact-common = {path = "../../packages/common", editable = true}
+directact-fastwam = {path = "../../packages/fastwam", editable = true}
+torch = {index = "pytorch-cpu"}
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

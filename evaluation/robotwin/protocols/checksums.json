@@ -1,0 +1,10 @@
+{
+  "clean": {
+    "cases": 3300,
+    "sha256": "f93e802916c6c5e1f6ed2d3122996b16090fe5ce5c7be66ad0f5965316e3cc0d"
+  },
+  "randomized": {
+    "cases": 3300,
+    "sha256": "529d4810ed11927b68926520521789a49fd5f3845539c1cee2bb761ed0b199c7"
+  }
+}

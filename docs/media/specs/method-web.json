@@ -1,0 +1,41 @@
+{
+  "title": "Figure 1 generation-call counters",
+  "canvas": {
+    "width": 1200,
+    "height": 576
+  },
+  "style": {
+    "font_family": "DejaVu Sans, sans-serif",
+    "bg_color": "#FFFFFF"
+  },
+  "nodes": [
+    {
+      "id": "fm",
+      "label": "10 / 10 expert calls",
+      "x": 165,
+      "y": 544,
+      "width": 300,
+      "height": 40,
+      "shape": "rounded",
+      "fill": "#EDF3F9",
+      "stroke": "#345F80",
+      "text_color": "#345F80",
+      "font_size": 19
+    },
+    {
+      "id": "da",
+      "label": "1 / 1 \u00b7 chunk ready",
+      "x": 505,
+      "y": 544,
+      "width": 300,
+      "height": 40,
+      "shape": "rounded",
+      "fill": "#FCF0EB",
+      "stroke": "#B54A41",
+      "text_color": "#B54A41",
+      "font_size": 19
+    }
+  ],
+  "labels": [],
+  "edges": []
+}

@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-17",
+  "schematic": {
+    "title": "Animated paper Figure 1",
+    "editable_source": {
+      "file": "specs/figure1-source.svg",
+      "bytes": 40531,
+      "sha256": "e9ab63be0f62616ac7dec380edcad2401c41cb399d18205704942bda6b4f0160"
+    },
+    "overlay_source": {
+      "file": "specs/method-web.json",
+      "bytes": 795,
+      "sha256": "f79d2cab644f1185db93f75f9e4aa0f63a7093523eede80ae2fa0533e7d757eb"
+    },
+    "outputs": [
+      {
+        "file": "method-web.svg",
+        "bytes": 50103,
+        "sha256": "b571207e643443bc054faadc543db7a2fec4e2d4cc1462399414afd8c695eefc"
+      },
+      {
+        "file": "method-web.png",
+        "bytes": 141836,
+        "sha256": "75cf1f356af71133a46ef955ccbf9d1b3ab9f13d419d8ce61cef2a558064fd92"
+      },
+      {
+        "file": "method-web.webp",
+        "bytes": 894998,
+        "sha256": "d8f286af0691c3122af4508b764a680c9f805f56ca1495356760e2019499403a"
+      }
+    ],
+    "renderer": "scripts/build_method_animation.py; FigureSpec overlay + native librsvg/cairo",
+    "note": "Website adaptation of the approved paper figure. Conditions prefill once; layerwise K/V are reused, velocity and action heatmaps follow an illustrative Euler trajectory. The measured result labels and bar endpoints remain fixed; animated latency fills preserve each benchmark ratio. Animation pacing is not measured inference time. Approved paper files are unchanged. Success-fill easing follows the interpolated RoboTwin 1/2/4/8/10-step ratios; LIBERO and Franka reuse only this animation profile, not new performance measurements. Reduction arrows are hidden until latency fills finish. Paired K/V slots and synchronized tower/cache, layer and path pulses explicitly show each cached-condition read. The conditioning backbone is not recomputed on every action-expert call. Action Expert layers explicitly display Q/K/V, recomputed and illuminated together on each call; action K/V are not reused across denoising rounds. Initial projection slots are empty. Condition K/V labels appear during prefill; action Q/K/V only appear upon layer computation and reset each denoising call.",
+    "trajectory_source": {
+      "file": "specs/method-trajectory.json",
+      "bytes": 28931,
+      "sha256": "c06afb32cdc730d59cd9960114699fc81f88731e6b798260b5b85eda009f5e0e"
+    },
+    "conditioning_source": {
+      "file": "specs/method-conditioning.json",
+      "bytes": 231,
+      "sha256": "1b4fd318a8e1a5987fae1902f6af891c16b18f2085b3b5029c86ec215d68d0ea"
+    }
+  },
+  "video_source": {
+    "title": "DirectAct real-world companion video",
+    "sha256": "efd7ce4daae126bb4a65562fe2193892763770fb2a37d559c64b4014c8b72a73",
+    "bytes": 22073489,
+    "frame_count": 4882,
+    "width": 1920,
+    "height": 1080,
+    "container_duration_seconds": 162.736,
+    "playback_speed": 1
+  },
+  "full_video": {
+    "file": "real-world-demo.mp4",
+    "bytes": 22073489,
+    "sha256": "efd7ce4daae126bb4a65562fe2193892763770fb2a37d559c64b4014c8b72a73",
+    "codec": "H.264",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "average_frame_rate": "7498752/249961",
+    "frame_count": 4882,
+    "container_duration_seconds": 162.736,
+    "encoded_video_packets_sha256": "f0719790cd96d4b4c73d20ffd55cc322e4954733d51d3affdcd77fef4e6eb347",
+    "ffmpeg_options": [
+      "-map",
+      "0:v:0",
+      "-c:v",
+      "copy",
+      "-map_metadata",
+      "-1",
+      "-movflags",
+      "+faststart"
+    ],
+    "note": "Original 1080p video stream copied without re-encoding. Source frame timing, all 4882 frames, six sections, labels and 1x playback retained. Container metadata removed and faststart enabled. Video-only source."
+  },
+  "loop_preview": {
+    "file": "real-world-preview.webp",
+    "bytes": 8559046,
+    "sha256": "d0d5771cc2886be92709a712fc37732c3d9d176504095f06c9ed432c1d3435dd",
+    "format": "animated WebP",
+    "width": 1280,
+    "height": 720,
+    "sampling_fps": 30,
+    "frame_count": 600,
+    "duration_ms": 19999,
+    "loop": 0,
+    "encoder": {
+      "codec": "libwebp_anim",
+      "quality": 80,
+      "compression_level": 4
+    },
+    "source_intervals_seconds": {
+      "bracket": {
+        "FlowMatching": [
+          11.2,
+          16.2
+        ],
+        "DirectAct": [
+          14.8,
+          19.8
+        ]
+      },
+      "insertion": {
+        "FlowMatching": [
+          43.8,
+          48.8
+        ],
+        "DirectAct": [
+          44.5,
+          49.5
+        ]
+      },
+      "basket": {
+        "FlowMatching": [
+          74.9,
+          79.9
+        ],
+        "DirectAct": [
+          74.9,
+          79.9
+        ]
+      },
+      "stacking": {
+        "FlowMatching": [
+          94.4,
+          99.4
+        ],
+        "DirectAct": [
+          91.8,
+          96.8
+        ]
+      }
+    },
+    "selection": "Four 5-second excerpts at 1x speed. Each side starts at the corresponding task phase."
+  },
+  "evaluation_context": {
+    "model": "Fast-WAM",
+    "methods": [
+      "FlowMatching,10calls",
+      "DirectAct-Huber,1call"
+    ],
+    "prediction_horizon": 32,
+    "executed_prefix": 16,
+    "native_action_dim": 8,
+    "data_fps": 30,
+    "trials_per_task_method": 50,
+    "tasks": 4,
+    "successes": {
+      "FlowMatching": 179,
+      "DirectAct-Huber": 177
+    },
+    "total_trials_per_method": 200,
+    "note": "Selected clips illustrate behavior; aggregate success comes from the complete recorded evaluation, not this preview."
+  },
+  "poster": {
+    "file": "real-world-poster.jpg",
+    "bytes": 153136,
+    "sha256": "bcb9837327f6ac3be87bbeb93d177329b3ceaa59d35d8de8feaa920377236db2",
+    "width": 1920,
+    "height": 1080,
+    "source_seconds": 16,
+    "note": "Uncropped original video frame; no added graphics or generated imagery."
+  },
+  "reproduction": {
+    "script": "scripts/build_web_video.py",
+    "source_required": "Approved companion video matching video_source.sha256",
+    "dependencies": [
+      "FFmpeg with drawtext and libwebp",
+      "ffprobe",
+      "DejaVu Sans",
+      "Pillow"
+    ]
+  },
+  "web_figures": {
+    "speed": {
+      "file": "speed-comparison.svg",
+      "bytes": 7396,
+      "sha256": "38a03db3e055736b9857a79f4bcd3d0a9b51509fc005f4070b9b22c0e37a0fc7"
+    },
+    "data": {
+      "file": "web-results.json",
+      "bytes": 4509,
+      "sha256": "b786f3d8455ccf733de19281a5f8cc927895bd7a3093153bf017b504a577385e"
+    },
+    "script": "scripts/render_web_figures.py",
+    "meaning": "Full-policy and cached-condition action-expert latency are separate measurements. Each metric column uses a shared linear millisecond scale from zero."
+  },
+  "homepage_evidence": {
+    "renderer": "scripts/render_web_evidence.py",
+    "source": "Reported experiments; source values and cohorts in web-results.json",
+    "outputs": [
+      {
+        "file": "training-cost.svg",
+        "bytes": 4498,
+        "sha256": "db3853bf6e0d40d6e1629ca7ed8d8f18b0b3ee0ff09a3464ae28f5881dd6b6d5"
+      },
+      {
+        "file": "training-cost.png",
+        "bytes": 84550,
+        "sha256": "d7832aa9c564c87f26987a294570e5be6ec11810e72e0f711ac94a912d66c10a"
+      },
+      {
+        "file": "franka-task-results.svg",
+        "bytes": 108816,
+        "sha256": "38e4718bfa80cbbc52327802530edaa2ffe6cac354c10541dd8998ee5b1b5f19"
+      },
+      {
+        "file": "franka-task-results.png",
+        "bytes": 477412,
+        "sha256": "efe916797bc2e99a67df35b67dff0d655113406f9372973f1687972ff95edf12"
+      },
+      {
+        "file": "franka-task-flip.jpg",
+        "bytes": 18794,
+        "sha256": "f579e1ebf3dbb109c8a1ec3f29cda50c257dd6adccbd101b02ce424126dab770"
+      },
+      {
+        "file": "franka-task-load.jpg",
+        "bytes": 22851,
+        "sha256": "7dcdf43ab3b4b69def54a6ea0a1cb84783ee1d993c666a5418544a896c9ab6ef"
+      },
+      {
+        "file": "franka-task-insert.jpg",
+        "bytes": 17254,
+        "sha256": "e6a2c41a819b97637ef0cbd4ccd6f6045e78dbaf8e63f6db0bfbeb75c801d170"
+      },
+      {
+        "file": "franka-task-stack.jpg",
+        "bytes": 18595,
+        "sha256": "f950b587d818bcfa3042e7556f37517857376cab00296076aa65c4aadc476914"
+      },
+      {
+        "file": "specs/franka-task-frames.json",
+        "bytes": 1401,
+        "sha256": "375d32f4914805ef269971914c44821b09ebf07061519a6755cd56f3b3e38f49"
+      }
+    ],
+    "meaning": "Training comparison includes FlowMatching, Endpoint FM, MeanFlow and DirectAct in seconds per update on the indicated hardware, not total project cost. DirectAct uses direct demonstration supervision without teacher distillation. Robot scores summarize 50 trials per task and method; thumbnails show selected DirectAct executions from the original companion video."
+  }
+}

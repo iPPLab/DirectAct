@@ -1,0 +1,182 @@
+{
+  "experiments": [
+    {
+      "id": "robotwin_flow_matching",
+      "checkpoint_id": "fastwam_robotwin_flow_matching",
+      "benchmark": "robotwin",
+      "H": 32,
+      "execution_schedule": [
+        24
+      ],
+      "inference_steps": 10,
+      "conditions": [
+        "clean",
+        "randomized"
+      ],
+      "episodes_per_task": 66,
+      "study": "main"
+    },
+    {
+      "id": "robotwin_directact",
+      "checkpoint_id": "fastwam_robotwin_directact",
+      "benchmark": "robotwin",
+      "H": 32,
+      "execution_schedule": [
+        24
+      ],
+      "inference_steps": 1,
+      "conditions": [
+        "clean",
+        "randomized"
+      ],
+      "episodes_per_task": 66,
+      "study": "main"
+    },
+    {
+      "id": "robotwin_endpoint_fm",
+      "checkpoint_id": "fastwam_robotwin_endpoint_fm",
+      "benchmark": "robotwin",
+      "H": 32,
+      "execution_schedule": [
+        24
+      ],
+      "inference_steps": 1,
+      "conditions": [
+        "clean",
+        "randomized"
+      ],
+      "episodes_per_task": 66,
+      "study": "main"
+    },
+    {
+      "id": "robotwin_meanflow",
+      "checkpoint_id": "fastwam_robotwin_meanflow",
+      "benchmark": "robotwin",
+      "H": 32,
+      "execution_schedule": [
+        24
+      ],
+      "inference_steps": 1,
+      "conditions": [
+        "clean",
+        "randomized"
+      ],
+      "episodes_per_task": 66,
+      "study": "main"
+    },
+    {
+      "id": "libero_flow_matching",
+      "checkpoint_id": "pi_vla_libero_flow_matching",
+      "benchmark": "libero",
+      "H": 10,
+      "execution_schedule": [
+        5
+      ],
+      "inference_steps": 10,
+      "cohorts": [
+        "standard50",
+        "supplement_spatial_long50"
+      ],
+      "suite_episodes_per_task": [
+        100,
+        50,
+        50,
+        100
+      ],
+      "study": "main",
+      "macro_average": true
+    },
+    {
+      "id": "libero_directact",
+      "checkpoint_id": "pi_vla_libero_directact",
+      "benchmark": "libero",
+      "H": 10,
+      "execution_schedule": [
+        5
+      ],
+      "inference_steps": 1,
+      "cohorts": [
+        "standard50",
+        "supplement_spatial_long50"
+      ],
+      "suite_episodes_per_task": [
+        100,
+        50,
+        50,
+        100
+      ],
+      "study": "main",
+      "macro_average": true
+    },
+    {
+      "id": "libero_endpoint_fm",
+      "checkpoint_id": "pi_vla_libero_endpoint_fm",
+      "benchmark": "libero",
+      "H": 10,
+      "execution_schedule": [
+        5
+      ],
+      "inference_steps": 1,
+      "cohorts": [
+        "standard50",
+        "supplement_spatial_long50"
+      ],
+      "suite_episodes_per_task": [
+        100,
+        50,
+        50,
+        100
+      ],
+      "study": "main",
+      "macro_average": true
+    },
+    {
+      "id": "libero_meanflow",
+      "checkpoint_id": "pi_vla_libero_meanflow",
+      "benchmark": "libero",
+      "H": 10,
+      "execution_schedule": [
+        5
+      ],
+      "inference_steps": 1,
+      "cohorts": [
+        "standard50",
+        "supplement_spatial_long50"
+      ],
+      "suite_episodes_per_task": [
+        100,
+        50,
+        50,
+        100
+      ],
+      "study": "main",
+      "macro_average": true
+    },
+    {
+      "id": "franka_flow_matching",
+      "checkpoint_id": "fastwam_franka_flow_matching",
+      "benchmark": "franka",
+      "H": 32,
+      "execution_schedule": [
+        16
+      ],
+      "inference_steps": 10,
+      "episodes_per_task": 50,
+      "study": "main",
+      "online_motion_not_automatic": true
+    },
+    {
+      "id": "franka_directact",
+      "checkpoint_id": "fastwam_franka_directact",
+      "benchmark": "franka",
+      "H": 32,
+      "execution_schedule": [
+        16
+      ],
+      "inference_steps": 1,
+      "episodes_per_task": 50,
+      "study": "main",
+      "online_motion_not_automatic": true
+    }
+  ]
+}

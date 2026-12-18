@@ -1,0 +1,54 @@
+{
+  "source_video": "real-world-demo.mp4",
+  "source_sha256": "efd7ce4daae126bb4a65562fe2193892763770fb2a37d559c64b4014c8b72a73",
+  "frames": [
+    {
+      "file": "franka-task-flip.jpg",
+      "video_seconds": 16,
+      "crop_xywh": [
+        984,
+        248,
+        888,
+        672
+      ],
+      "view": "DirectAct main camera; illustrative successful trial",
+      "sha256": "f579e1ebf3dbb109c8a1ec3f29cda50c257dd6adccbd101b02ce424126dab770"
+    },
+    {
+      "file": "franka-task-load.jpg",
+      "video_seconds": 66,
+      "crop_xywh": [
+        984,
+        248,
+        888,
+        672
+      ],
+      "view": "DirectAct main camera; illustrative successful trial",
+      "sha256": "7dcdf43ab3b4b69def54a6ea0a1cb84783ee1d993c666a5418544a896c9ab6ef"
+    },
+    {
+      "file": "franka-task-insert.jpg",
+      "video_seconds": 44,
+      "crop_xywh": [
+        984,
+        248,
+        888,
+        672
+      ],
+      "view": "DirectAct main camera; illustrative successful trial",
+      "sha256": "e6a2c41a819b97637ef0cbd4ccd6f6045e78dbaf8e63f6db0bfbeb75c801d170"
+    },
+    {
+      "file": "franka-task-stack.jpg",
+      "video_seconds": 100,
+      "crop_xywh": [
+        984,
+        248,
+        888,
+        672
+      ],
+      "view": "DirectAct main camera; illustrative successful trial",
+      "sha256": "f950b587d818bcfa3042e7556f37517857376cab00296076aa65c4aadc476914"
+    }
+  ]
+}

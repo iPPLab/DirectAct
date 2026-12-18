@@ -1,0 +1,17 @@
+{
+  "figures": [
+    {
+      "paper_figure": "Figure1.pdf",
+      "file": "overview.pdf",
+      "source_sha256": "70eb93b697c2dda39dc168b55d45447b89a078b0d2bed5e07c803cbc09f837a5",
+      "copy_sha256": "70eb93b697c2dda39dc168b55d45447b89a078b0d2bed5e07c803cbc09f837a5"
+    },
+    {
+      "paper_figure": "learning.pdf",
+      "file": "analysis.pdf",
+      "source_sha256": "c3bfce5441c63ba29c2563897a8b59e4647937968843340cc1d8d18a7eff07a4",
+      "copy_sha256": "c3bfce5441c63ba29c2563897a8b59e4647937968843340cc1d8d18a7eff07a4"
+    }
+  ],
+  "svg_type": "PDF vector rendering with outlined text"
+}

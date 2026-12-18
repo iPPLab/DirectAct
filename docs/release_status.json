@@ -1,0 +1,18 @@
+{
+  "stage": "main_experiments_and_multiroute_records",
+  "checkpoint_registry_entries": 10,
+  "pi_method_implementations": 4,
+  "clean_install_admitted": true,
+  "full_trained_checkpoint_parity_admitted": false,
+  "portable_training_device_gate_admitted": false,
+  "weights_hosted": true,
+  "selected_checkpoint_upload_status": "uploaded_content_verified",
+  "contract_tests": 43,
+  "reduced_model_parity_cases": 11,
+  "clean_install_scope": "CPU backends only; simulator and accelerators pending",
+  "paired_robotwin_manifest_cases": 6600,
+  "project_code_license": "MIT",
+  "simulator_full_weight_acceptance": false,
+  "public_checkpoint_inventory_entries": 14,
+  "last_observed_hf_revision": "4627dac8d5f437a36416282f2f420e20034f25f3"
+}

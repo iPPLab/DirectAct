@@ -1,0 +1,58 @@
+{
+  "robotwin_main": {
+    "tasks": 50,
+    "conditions": [
+      "clean",
+      "randomized"
+    ],
+    "episodes_per_task": 66,
+    "H": 32,
+    "K": 24
+  },
+  "libero_main": {
+    "suites": [
+      "spatial",
+      "object",
+      "goal",
+      "long"
+    ],
+    "tasks_per_suite": 10,
+    "episodes_per_task": [
+      100,
+      50,
+      50,
+      100
+    ],
+    "aggregation": "unweighted mean across four suites",
+    "standard": 50,
+    "supplemental": {
+      "spatial": 50,
+      "long": 50
+    },
+    "H": 10,
+    "K": 5
+  },
+  "franka": {
+    "tasks": 4,
+    "episodes_per_task": 50,
+    "H": 32,
+    "K": 16,
+    "action_rate_hz": 30,
+    "checkpoint_updates": 19085,
+    "methods": [
+      "flow_matching",
+      "directact"
+    ]
+  },
+  "latency": {
+    "calls": 10000,
+    "batch_size": 1,
+    "exclude_compilation_and_warmup": true,
+    "metrics": [
+      "full_policy",
+      "isolated_cached_action_expert"
+    ],
+    "asynchronous_dispatch": "block on device completion",
+    "caveat": "isolated expert is not an exact additive split of the deployed fused computation"
+  }
+}

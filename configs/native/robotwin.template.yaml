@@ -1,0 +1,32 @@
+paths:
+  read:
+    video_dit_orbax: ${VIDEO_DIT_ORBAX}
+    vae_orbax: ${VAE_ORBAX}
+    action_dit_init: ${ACTION_DIT_INIT}
+    training_data: ${TRAINING_DATA}
+    dataset_stats: ${DATASET_STATS}
+    text_embeddings: ${TEXT_EMBEDDINGS}
+  write:
+    runs: ${RUNS}
+    jax_cache: ${JAX_CACHE}
+    code_packages: ${CODE_PACKAGES}
+tpu:
+  zone: ${TPU_ZONE}
+  accelerator: ${TPU_ACCELERATOR}
+  runtime_version: ${TPU_RUNTIME_VERSION}
+data:
+  task_filter: null
+flow:
+  tau_copies: 1
+  copy_lengths: null
+training:
+  learning_rate: 0.0001
+  weight_decay: 0.01
+  num_epochs: 5
+  steps: 29365
+  decay_steps: 29365
+  global_batch_size: 1024
+  micro_batch_size: 1024
+  checkpoint:
+    full_every: 200
+    bf16_every: 29365

@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-21",
+  "reference_commit": "4ce05e1",
+  "scope": "CPU reduced models; VLA vision stub and small Gemma. Not full checkpoint or simulator validation.",
+  "reference_fix": "Both Fast-WAM sides include the missing math import from the previous release masking helper.",
+  "contract_tests": 17,
+  "fastwam_checks": [
+    {
+      "method": "flow_matching",
+      "loss": "mse",
+      "parameter_tree_equal": true,
+      "loss_max_error": 0.0,
+      "inference_max_error": 0.0,
+      "finite_gradients": true
+    },
+    {
+      "method": "directact",
+      "loss": "mse",
+      "parameter_tree_equal": true,
+      "loss_max_error": 0.0,
+      "inference_max_error": 0.0,
+      "finite_gradients": true
+    },
+    {
+      "method": "directact",
+      "loss": "huber",
+      "parameter_tree_equal": true,
+      "loss_max_error": 0.0,
+      "inference_max_error": 0.0,
+      "finite_gradients": true
+    },
+    {
+      "method": "endpoint_fm",
+      "loss": "huber",
+      "parameter_tree_equal": true,
+      "loss_max_error": 0.0,
+      "inference_max_error": 0.0,
+      "finite_gradients": true
+    },
+    {
+      "method": "meanflow",
+      "loss": "adaptive_mse",
+      "parameter_tree_equal": true,
+      "loss_max_error": 0.0,
+      "inference_max_error": 0.0,
+      "finite_gradients": true
+    }
+  ],
+  "pi_vla_checks": [
+    {
+      "method": "flow_matching",
+      "loss": "mse",
+      "parameter_tree_equal": true,
+      "loss_max_error": 0.0,
+      "inference_max_error": 0.0,
+      "finite_gradients": true
+    },
+    {
+      "method": "directact",
+      "loss": "huber",
+      "parameter_tree_equal": true,
+      "loss_max_error": 0.0,
+      "inference_max_error": 0.0,
+      "finite_gradients": true
+    },
+    {
+      "method": "directact",
+      "loss": "mse",
+      "parameter_tree_equal": true,
+      "loss_max_error": 0.0,
+      "inference_max_error": 0.0,
+      "finite_gradients": true
+    },
+    {
+      "method": "endpoint_fm",
+      "loss": "mse",
+      "parameter_tree_equal": true,
+      "loss_max_error": 0.0,
+      "inference_max_error": 0.0,
+      "finite_gradients": true
+    },
+    {
+      "method": "endpoint_fm",
+      "loss": "huber",
+      "parameter_tree_equal": true,
+      "loss_max_error": 0.0,
+      "inference_max_error": 0.0,
+      "finite_gradients": true
+    },
+    {
+      "method": "meanflow",
+      "loss": "adaptive_mse",
+      "parameter_tree_equal": true,
+      "loss_max_error": 0.0,
+      "inference_max_error": 0.0,
+      "finite_gradients": true
+    }
+  ],
+  "full_trained_checkpoint_parity": false,
+  "real_device_training_resume": false,
+  "weight_upload": false
+}

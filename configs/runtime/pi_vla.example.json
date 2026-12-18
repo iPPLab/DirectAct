@@ -1,0 +1,16 @@
+{
+  "multihost": true,
+  "micro_batch": 256,
+  "fsdp_devices": 8,
+  "initialization": "gs://YOUR_SAME_REGION_BUCKET/original_interpolated_initializer/params",
+  "run_root": "gs://YOUR_SAME_REGION_BUCKET/directact/libero/run-name",
+  "data_prefixes": [
+    "gs://YOUR_SAME_REGION_BUCKET/libero/spatial",
+    "gs://YOUR_SAME_REGION_BUCKET/libero/object",
+    "gs://YOUR_SAME_REGION_BUCKET/libero/goal",
+    "gs://YOUR_SAME_REGION_BUCKET/libero/long"
+  ],
+  "stats": "/absolute/path/norm_stats.json",
+  "tokenizer": "/absolute/path/paligemma_tokenizer.model",
+  "cache": "/absolute/path/cache"
+}

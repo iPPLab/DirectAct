@@ -1,0 +1,6 @@
+task,instruction
+place_cans_plasticbox,Place both cans in the plastic box.
+place_bread_basket,Place both breads in the basket.
+stack_blocks_two,Stack the green block on the red block.
+blocks_ranking_rgb,"Arrange the red, green and blue blocks side by side in that spatial order."
+move_pillbottle_pad,Place the medicine bottle on the blue pad.

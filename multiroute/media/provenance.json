@@ -1,0 +1,139 @@
+{
+  "playback_targets_per_second": 12,
+  "views": [
+    "expert A",
+    "mean native commands",
+    "expert B"
+  ],
+  "records": [
+    {
+      "file": "blocks_ranking_rgb.mp4",
+      "bytes": 3135881,
+      "sha256": "602a4f68a55c0f1c1df11aacd2db6d92df94244c822577aaaae0d07e3331159a"
+    },
+    {
+      "file": "figure5.png",
+      "bytes": 445766,
+      "sha256": "bff8303d7c43c6f5de2de3b90b6b71aa7b5a33dc96046a90538b3df0ba26d560"
+    },
+    {
+      "file": "move_pillbottle_pad.mp4",
+      "bytes": 413961,
+      "sha256": "f8b35d01d4ec90cac8b268cc292c8968e07d31e06d418f51a32c26b21acc8657"
+    },
+    {
+      "file": "pill-a-0.jpg",
+      "bytes": 25330,
+      "sha256": "311d3ba670e7d0a0ab22d324cafe21ae479486786359586dba8dd786ad6ba27e"
+    },
+    {
+      "file": "pill-a-1.jpg",
+      "bytes": 22513,
+      "sha256": "9df15fe17002db2a142f0d1d4698f7806f10ff06dbe44e69b8a1d897f8cce1de"
+    },
+    {
+      "file": "pill-a-2.jpg",
+      "bytes": 22190,
+      "sha256": "fb2ff562516a4639870bdcf7604b1232945172754d4b4d7757407b6456e4884a"
+    },
+    {
+      "file": "pill-b-0.jpg",
+      "bytes": 25330,
+      "sha256": "311d3ba670e7d0a0ab22d324cafe21ae479486786359586dba8dd786ad6ba27e"
+    },
+    {
+      "file": "pill-b-1.jpg",
+      "bytes": 24244,
+      "sha256": "366acdf01f4d4dacb23e0cfc354794b32dd45904a704a99541fdc7c3012469eb"
+    },
+    {
+      "file": "pill-b-2.jpg",
+      "bytes": 22197,
+      "sha256": "0c03b8171912d6aadd4ce8edfe8c4e7bb4a301d1a696714c4972002e7afdffbe"
+    },
+    {
+      "file": "pill-mean-0.jpg",
+      "bytes": 25330,
+      "sha256": "311d3ba670e7d0a0ab22d324cafe21ae479486786359586dba8dd786ad6ba27e"
+    },
+    {
+      "file": "pill-mean-1.jpg",
+      "bytes": 22996,
+      "sha256": "bce4907ccd178c2ba1272067e9c7729dbc6e85800390365da98743a3424859c9"
+    },
+    {
+      "file": "pill-mean-2.jpg",
+      "bytes": 22165,
+      "sha256": "35e024cd744bf0b383dfbd2d6e58d8a14078cc9b5831ab9ccb29ceb215893fe1"
+    },
+    {
+      "file": "place_bread_basket.mp4",
+      "bytes": 1407544,
+      "sha256": "cdf6a641206f76eedb00845d5d1e52f544be94b5fc6ee3519b6849f9765b70f7"
+    },
+    {
+      "file": "place_cans_plasticbox.mp4",
+      "bytes": 1960192,
+      "sha256": "45c034a600700a92872cabd64e5edebf34df82df4abf99f8dac5529a56344dc0"
+    },
+    {
+      "file": "routes.webp",
+      "bytes": 15018724,
+      "sha256": "806a3bc43754fb520e2126a1b0700d4b3cd574792c845311c40a203810661297",
+      "width": 1440,
+      "height": 646,
+      "fps": 24,
+      "source_panel_width": 960
+    },
+    {
+      "file": "stack-a-0.jpg",
+      "bytes": 15988,
+      "sha256": "0db853cd2e0ad06c2365192fab49da6915343ca2ade2a9c74dbd0a57dc13ad60"
+    },
+    {
+      "file": "stack-a-1.jpg",
+      "bytes": 26691,
+      "sha256": "3f474f184ae722de44f372a21ffec6242d3673f6299214690e70cbb41af92810"
+    },
+    {
+      "file": "stack-a-2.jpg",
+      "bytes": 27037,
+      "sha256": "86aad916e4dd69b8162398ab43b43433ae0b167d9305eae3e963fdf2f49d85dd"
+    },
+    {
+      "file": "stack-b-0.jpg",
+      "bytes": 15988,
+      "sha256": "0db853cd2e0ad06c2365192fab49da6915343ca2ade2a9c74dbd0a57dc13ad60"
+    },
+    {
+      "file": "stack-b-1.jpg",
+      "bytes": 25797,
+      "sha256": "7bcaebe16aedc9988cf7ba038dec6d467f2c3c4e65a8088a32426f200fed157b"
+    },
+    {
+      "file": "stack-b-2.jpg",
+      "bytes": 26463,
+      "sha256": "2f989e38103879010435ef0e01488856149af759036ee5673009e3c8418e44bd"
+    },
+    {
+      "file": "stack-mean-0.jpg",
+      "bytes": 15988,
+      "sha256": "0db853cd2e0ad06c2365192fab49da6915343ca2ade2a9c74dbd0a57dc13ad60"
+    },
+    {
+      "file": "stack-mean-1.jpg",
+      "bytes": 22813,
+      "sha256": "944ac06f139a3d1fbf8eb9655d6f88611c11817ae1dfed7850494a29f8701f24"
+    },
+    {
+      "file": "stack-mean-2.jpg",
+      "bytes": 25128,
+      "sha256": "4d5ca0c4fdd582f709fc54b5fc7916e36cb1e69f5f4592611cf9b93cabb660cf"
+    },
+    {
+      "file": "stack_blocks_two.mp4",
+      "bytes": 978902,
+      "sha256": "a7925ed23820c4758514d017704a86043ed861092981ef00c2b1e82f4268f991"
+    }
+  ]
+}

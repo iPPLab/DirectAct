@@ -1,0 +1,20 @@
+{
+  "name": "DirectAct",
+  "repository_url": "https://github.com/iPPLab/DirectAct",
+  "paper": {
+    "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+    "url": "https://arxiv.org/abs/2612.29037",
+    "authors": [
+      "Yuanhao Guo",
+      "Junhao Tan",
+      "Hejun Zhang",
+      "Boxuan Dong",
+      "Bin Xiao",
+      "Junyi Hu",
+      "Zhenxiong Tan",
+      "Weihao Yu"
+    ],
+    "year": 2026,
+    "primary_class": "cs.RO"
+  }
+}

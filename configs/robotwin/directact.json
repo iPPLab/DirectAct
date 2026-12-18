@@ -1,0 +1,42 @@
+{
+  "id": "fastwam_robotwin_directact",
+  "model": "fastwam",
+  "benchmark": "robotwin",
+  "method": "directact",
+  "loss": "huber",
+  "action_dim": 14,
+  "state_dim": 14,
+  "prediction_horizon": 32,
+  "training_step": 29365,
+  "ema": false,
+  "checkpoint_format": "orbax",
+  "deployment_dtype": "bfloat16",
+  "local_checkpoint": "checkpoints/robotwin/directact",
+  "role": "main",
+  "executed_prefix": 24,
+  "inference_steps": 1,
+  "training_batch": 1024,
+  "training_updates": 29365,
+  "initialization": "original_wan22_interpolated_action",
+  "load_embodied_policy_weights": false,
+  "param_dtype": "float32",
+  "compute_dtype": "bfloat16",
+  "export_dtype": "bfloat16",
+  "denormalize_dtype": "float32",
+  "checkpoint": "checkpoints/robotwin/directact",
+  "save_every": 200,
+  "keep_full_last": 2,
+  "validation": {
+    "trajectory_fraction": 0.01,
+    "trajectories": 275,
+    "every": 2000,
+    "metrics": [
+      "Huber",
+      "MSE",
+      "MAE"
+    ],
+    "normalization": "historical shared statistics; include fitting limitation from observer metadata",
+    "enabled": true
+  },
+  "seed": 42
+}

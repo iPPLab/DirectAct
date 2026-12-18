@@ -1,0 +1,7 @@
+{
+  "repository": "https://github.com/iPPLab/FastWAM-JAX",
+  "revision": "54e1ad264eedae85472edda3ddd159557fc46a00",
+  "client_path": "eval/rt_client/script/eval_policy_client.py",
+  "client_sha256": "24faac28f3caec7f9d1276570e9db06df7736601530aac892ad6756e9b96dc34",
+  "license": "MIT"
+}

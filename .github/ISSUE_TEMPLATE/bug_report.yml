@@ -1,0 +1,29 @@
+name: Bug report
+description: Report a reproducible problem with code, documentation or a recipe.
+title: "[Bug] "
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe expected and observed behavior.
+    validations:
+      required: true
+  - type: input
+    id: recipe
+    attributes:
+      label: Recipe or evaluation ID
+      description: If applicable, copy the ID from scripts/catalog.py.
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Command and error
+      description: Include a minimal reproduction and traceback. Remove credentials and private data.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Commit, Python/backend versions, hardware, and input shapes or H/K/call count when relevant.

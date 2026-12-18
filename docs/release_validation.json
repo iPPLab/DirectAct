@@ -1,0 +1,139 @@
+{
+  "date": "2026-11-24",
+  "scope": "Clean CPU backend installations and reduced-model checks; no full-weight GPU/simulator or multi-host TPU acceptance.",
+  "environment_lockfiles": [
+    "envs/fastwam/uv.lock",
+    "envs/pi_vla/uv.lock"
+  ],
+  "unit_tests": {
+    "collected": 31,
+    "system_python_passed": 28,
+    "system_python_skipped_numpy": 3,
+    "backend_evaluation_tests_passed": 6,
+    "backend_all_passed": 31
+  },
+  "model_checks": {
+    "fastwam": [
+      {
+        "method": "flow_matching",
+        "loss": 2.7680113315582275,
+        "finite_gradients": true,
+        "checkpoint_roundtrip": true,
+        "next_update_equal": true,
+        "inference_shape": [
+          2,
+          8,
+          3
+        ]
+      },
+      {
+        "method": "directact",
+        "loss": 3.422788143157959,
+        "finite_gradients": true,
+        "checkpoint_roundtrip": true,
+        "next_update_equal": true,
+        "inference_shape": [
+          2,
+          8,
+          3
+        ]
+      },
+      {
+        "method": "endpoint_fm",
+        "loss": 2.6808531284332275,
+        "finite_gradients": true,
+        "checkpoint_roundtrip": true,
+        "next_update_equal": true,
+        "inference_shape": [
+          2,
+          8,
+          3
+        ]
+      },
+      {
+        "method": "meanflow",
+        "loss": 2.656365394592285,
+        "finite_gradients": true,
+        "checkpoint_roundtrip": true,
+        "next_update_equal": true,
+        "inference_shape": [
+          2,
+          8,
+          3
+        ]
+      }
+    ],
+    "pi_vla": [
+      {
+        "method": "flow_matching",
+        "loss": 2.769315481185913,
+        "finite_gradients": true,
+        "checkpoint_roundtrip": true,
+        "next_update_equal": true,
+        "inference_shape": [
+          1,
+          10,
+          7
+        ]
+      },
+      {
+        "method": "directact",
+        "loss": 0.36844775080680847,
+        "finite_gradients": true,
+        "checkpoint_roundtrip": true,
+        "next_update_equal": true,
+        "inference_shape": [
+          1,
+          10,
+          7
+        ]
+      },
+      {
+        "method": "endpoint_fm",
+        "loss": 2.7157857418060303,
+        "finite_gradients": true,
+        "checkpoint_roundtrip": true,
+        "next_update_equal": true,
+        "inference_shape": [
+          1,
+          10,
+          7
+        ]
+      },
+      {
+        "method": "meanflow",
+        "loss": 0.9996491074562073,
+        "finite_gradients": true,
+        "checkpoint_roundtrip": true,
+        "next_update_equal": true,
+        "inference_shape": [
+          1,
+          10,
+          7
+        ]
+      }
+    ]
+  },
+  "robotwin_paired_scenes": {
+    "clean": 3300,
+    "randomized": 3300,
+    "all_initial_observation_hashes_present": true
+  },
+  "not_validated": [
+    "Full pretrained weight parity in the packaged simulator adapters",
+    "GPU kernels and full-size memory requirements",
+    "TPU multi-host training and full-state restart"
+  ],
+  "historical_hf_inventory_check": {
+    "revision": "f18af37003bec5839dd31978571fae566edc5f1d",
+    "files": 52,
+    "parameter_payload_files": 0
+  },
+  "hf_inventory_check": {
+    "date": "2026-12-17",
+    "revision": "4627dac8d5f437a36416282f2f420e20034f25f3",
+    "files": 838,
+    "parameter_payload_files": 785,
+    "scope": "Registry, checksum inventories, file sizes and Hub metadata. No full model inference in this check."
+  }
+}

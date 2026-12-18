@@ -1,0 +1,5 @@
+{
+  "label": "MoT · KV cache",
+  "read_phase": [0.08, 0.445],
+  "meaning": "WM/VLM condition K/V are computed once and reused at corresponding MoT layers. Repeated illumination denotes cache reads, not backbone forward passes."
+}

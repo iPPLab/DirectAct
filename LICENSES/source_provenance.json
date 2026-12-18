@@ -1,0 +1,79 @@
+{
+  "repository": "https://github.com/iPPLab/FastWAM-JAX",
+  "revision": "54e1ad264eedae85472edda3ddd159557fc46a00",
+  "license": "MIT; inherited third-party notices apply",
+  "files": [
+    {
+      "upstream_path": "src/fastwam_jax/data/pool.py",
+      "local_path": "packages/fastwam/src/fastwam_tpu/data/pool.py",
+      "upstream_sha256": "51c3236c65ec42ef0b1a44b6d46e86e20fecb99cb57ac4d1205ab3a5c7477eb2",
+      "relationship": "Common implementation with DirectAct-specific extensions; not byte-identical"
+    },
+    {
+      "upstream_path": "src/fastwam_jax/models/action_dit.py",
+      "local_path": "packages/fastwam/src/fastwam_tpu/models/action_dit.py",
+      "upstream_sha256": "0cc6f015da574e70916bfa91d65b0360e41475d3afe305b09347bfb69a6db133",
+      "relationship": "Common implementation with DirectAct-specific extensions; not byte-identical"
+    },
+    {
+      "upstream_path": "src/fastwam_jax/models/mot.py",
+      "local_path": "packages/fastwam/src/fastwam_tpu/models/mot.py",
+      "upstream_sha256": "5eb6d669d9add166cb9630abca548b07e70c8e158ad25747254bf824be1cde69",
+      "relationship": "Common implementation with DirectAct-specific extensions; not byte-identical"
+    },
+    {
+      "upstream_path": "src/fastwam_jax/models/wan/attention.py",
+      "local_path": "packages/fastwam/src/fastwam_tpu/models/wan/attention.py",
+      "upstream_sha256": "d5fb9f184f3cfdf73b3012f72a6a1e7005d8d11b6b573ee1e4f4bef8ea6d1ef8",
+      "relationship": "Common implementation with DirectAct-specific extensions; not byte-identical"
+    },
+    {
+      "upstream_path": "src/fastwam_jax/models/wan/embeddings.py",
+      "local_path": "packages/fastwam/src/fastwam_tpu/models/wan/embeddings.py",
+      "upstream_sha256": "4b9d4cf603addf5971049e6ecc352937b99ed16ee1f5a50527c3386bee74a366",
+      "relationship": "Common implementation with DirectAct-specific extensions; not byte-identical"
+    },
+    {
+      "upstream_path": "src/fastwam_jax/models/wan/transformer.py",
+      "local_path": "packages/fastwam/src/fastwam_tpu/models/wan/transformer.py",
+      "upstream_sha256": "ddadff21a8202ce6cf16341f42fbdc46068b089981aa9e324af423c1961e1313",
+      "relationship": "Common implementation with DirectAct-specific extensions; not byte-identical"
+    },
+    {
+      "upstream_path": "src/fastwam_jax/models/wan/tree_keys.py",
+      "local_path": "packages/fastwam/src/fastwam_tpu/models/wan/tree_keys.py",
+      "upstream_sha256": "24b56170573c50cdfcfe9b031b7fb7a106b05fbdb9865ac634d1c9568c97cf87",
+      "relationship": "Common implementation with DirectAct-specific extensions; not byte-identical"
+    },
+    {
+      "upstream_path": "src/fastwam_jax/models/wan/vae.py",
+      "local_path": "packages/fastwam/src/fastwam_tpu/models/wan/vae.py",
+      "upstream_sha256": "da1bd52f6f18430896d613ef0fec229499f400b1aeb1a5077feff33375450d9a",
+      "relationship": "Common implementation with DirectAct-specific extensions; not byte-identical"
+    },
+    {
+      "upstream_path": "src/fastwam_jax/training/checkpoint.py",
+      "local_path": "packages/fastwam/src/fastwam_tpu/training/checkpoint.py",
+      "upstream_sha256": "e9f91412df2870d0aea708f62a89ddb5018332064e9ee5eeda89dac98283bbc6",
+      "relationship": "Common implementation with DirectAct-specific extensions; not byte-identical"
+    },
+    {
+      "upstream_path": "src/fastwam_jax/training/remat.py",
+      "local_path": "packages/fastwam/src/fastwam_tpu/training/remat.py",
+      "upstream_sha256": "46b57082b36fe96283c31bd07bb9b49a9f1e67d7cf66cf04d85c863b13dbb1f1",
+      "relationship": "Common implementation with DirectAct-specific extensions; not byte-identical"
+    },
+    {
+      "upstream_path": "src/fastwam_jax/training/sharding.py",
+      "local_path": "packages/fastwam/src/fastwam_tpu/training/sharding.py",
+      "upstream_sha256": "ec6669ac0e47d228466c813de0abf9e9dd286fa8ce391ab01d9edbbea6ee3e52",
+      "relationship": "Common implementation with DirectAct-specific extensions; not byte-identical"
+    },
+    {
+      "upstream_path": "src/fastwam_jax/training/train.py",
+      "local_path": "packages/fastwam/src/fastwam_tpu/training/train.py",
+      "upstream_sha256": "2f563ae97795cea0efa5198567b06334e2765046935cddc7f5ed6edb04749480",
+      "relationship": "Common implementation with DirectAct-specific extensions; not byte-identical"
+    }
+  ]
+}

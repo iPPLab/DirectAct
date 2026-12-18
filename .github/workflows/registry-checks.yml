@@ -1,0 +1,47 @@
+name: Registry and protocol checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check undefined symbols
+        run: |
+          python3 -m pip install ruff==0.16.1
+          ruff check --select F821,F822,F823 packages scripts evaluation
+      - name: Check source, registries, and benchmark contracts
+        run: python3 -m unittest discover -s tests -v
+      - name: Check release files for private data
+        run: python3 scripts/release_check.py
+      - name: Inspect a checkpoint without weights
+        run: python3 scripts/checkpoints.py inspect pi_vla_libero_directact
+
+  cpu-backends:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        backend: [fastwam, pi_vla]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.12.3"
+      - name: Install locked CPU backend
+        run: uv sync --project envs/${{ matrix.backend }} --locked
+      - name: Check CPU loss, gradients and checkpoint recovery
+        env:
+          JAX_PLATFORMS: cpu
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: envs/${{ matrix.backend }}/.venv/bin/python scripts/smoke_backend.py ${{ matrix.backend }}
+      - name: Check evaluation transport and control conventions
+        run: envs/${{ matrix.backend }}/.venv/bin/python -m unittest discover -s tests -p 'test_evaluation*.py' -v

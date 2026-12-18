@@ -1,0 +1,24 @@
+{
+  "source": "specs/figure1-source.svg",
+  "source_version": "Figure 1; source identified by SHA-256",
+  "source_sha256": "e9ab63be0f62616ac7dec380edcad2401c41cb399d18205704942bda6b4f0160",
+  "fps": 24,
+  "duration_seconds": 12,
+  "width": 1200,
+  "height": 576,
+  "meaning": "Illustrative Euler trajectory, not recorded inference. Conditions prefill once; layerwise cached K/V condition every action-expert call. Measured result labels and bar endpoints remain fixed; fills reveal their ratios.",
+  "trajectory_file": "specs/method-trajectory.json",
+  "scope": "Layer bands denote repeated MoT layers, not a three-layer architecture. Conceptual conditioning paths omit model-specific auxiliary conditioning.",
+  "cache_visualization": "Paired K/V slots prefill once. Cache border, slots and attention paths pulse on each action-expert read; this does not represent WM/VLM recomputation.",
+  "action_projection_visualization": "Each action-expert layer explicitly shows Q, K and V. All three light together when that layer recomputes projections from the current action tokens, on every call; action K/V are not cached across denoising rounds. Empty slots precede computation; labels appear layer by layer after condition prefill and reset at the next call.",
+  "cache_style_source": "specs/method-conditioning.json",
+  "success_fill_easing": "RoboTwin step 1/2/4/8/10 success ratios, interpolated; visual fill only for other benchmarks",
+  "latency_arrow_reveal_seconds": [
+    7.0,
+    7.65
+  ],
+  "conditioning_seconds": 1.9,
+  "expert_call_seconds": 0.68,
+  "full_policy_speedup_claim": false,
+  "script": "scripts/build_method_animation.py"
+}
