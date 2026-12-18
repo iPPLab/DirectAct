@@ -3,7 +3,7 @@
 <h1>DirectAct</h1>
 <h3>Action Experts Can Just Predict the Action Chunk without Denoising</h3>
 <p>一次调用动作专家，直接生成完整动作块。无需采样噪声、迭代积分或教师蒸馏。</p>
-<p><!-- paper-nav --><a href="https://arxiv.org/abs/2612.29037">论文</a> · <!-- /paper-nav --><a href="https://huggingface.co/yuanhao-guo/DirectAct">模型权重</a> · <a href="multiroute/README.md">多路线实验</a> · <a href="#结果">结果</a> · <a href="docs/METHOD.md">方法</a> · <a href="docs/DEMO.md">真机演示</a> · <a href="#快速开始">快速开始</a> · <a href="docs/README_zh.md">文档</a> · <a href="README.md">English</a></p>
+<p><!-- paper-nav --><a href="https://arxiv.org/abs/2612.29037">论文</a> · <!-- /paper-nav --><a href="https://huggingface.co/ipplab/DirectAct">模型权重</a> · <a href="https://huggingface.co/datasets/ipplab/DirectAct-MultiRoute">数据集</a> · <a href="multiroute/README.md">多路线实验</a> · <a href="#结果">结果</a> · <a href="docs/METHOD.md">方法</a> · <a href="docs/DEMO.md">真机演示</a> · <a href="#快速开始">快速开始</a> · <a href="docs/README_zh.md">文档</a> · <a href="README.md">English</a></p>
 <a href="https://github.com/iPPLab/DirectAct/actions/workflows/registry-checks.yml"><img src="https://github.com/iPPLab/DirectAct/actions/workflows/registry-checks.yml/badge.svg" alt="源码与协议检查"></a>
 
 </div>
@@ -106,7 +106,7 @@ python3 scripts/checkpoints.py bind fastwam_robotwin_directact --path ./models/r
 
 </details>
 
-主实验配置包含 RoboTwin / LIBERO 各四种方法，以及 Franka 的 FlowMatching / DirectAct。[14 份公开权重](https://huggingface.co/yuanhao-guo/DirectAct)。[模型索引](docs/CHECKPOINTS.md) · [发布状态](docs/RELEASE_STATUS.md) · [复现说明](docs/REPRODUCIBILITY.md) · [常见问题](docs/TROUBLESHOOTING.md)
+主实验配置包含 RoboTwin / LIBERO 各四种方法，以及 Franka 的 FlowMatching / DirectAct。[14 份公开权重](https://huggingface.co/ipplab/DirectAct)。[模型索引](docs/CHECKPOINTS.md) · [发布状态](docs/RELEASE_STATUS.md) · [复现说明](docs/REPRODUCIBILITY.md) · [常见问题](docs/TROUBLESHOOTING.md)
 
 ## 论文与致谢
 

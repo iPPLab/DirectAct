@@ -44,7 +44,7 @@ class ReleaseCheck(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             p = root / 'README.md'
-            p.write_text('https://huggingface.co/yuanhao-guo/DirectAct\ngs://openpi-assets/model')
+            p.write_text('https://huggingface.co/ipplab/DirectAct\ngs://openpi-assets/model')
             self.assertFalse(audit(root, ['README.md']))
             p.write_text('gs://' + 'example-private-training-store/checkpoint')
             self.assertTrue(audit(root, ['README.md']))

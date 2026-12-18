@@ -17,6 +17,6 @@ python3 scripts/catalog.py --benchmark robotwin --method DirectAct
 python3 scripts/catalog.py --benchmark libero --method FlowMatching --evaluations
 ```
 
-这些命令只读取配置，不会启动训练或测评。代码与配置已提供；[下载模型权重](https://huggingface.co/yuanhao-guo/DirectAct) · [复算五任务实验](../multiroute/README.md)。重组后的完整运行验证进度见[发布状态](RELEASE_STATUS.md)。
+这些命令只读取配置，不会启动训练或测评。代码与配置已提供；[下载模型权重](https://huggingface.co/ipplab/DirectAct) · [复算五任务实验](../multiroute/README.md)。重组后的完整运行验证进度见[发布状态](RELEASE_STATUS.md)。
 
 [常见问题](TROUBLESHOOTING.md) · [反馈问题](https://github.com/iPPLab/DirectAct/issues/new/choose)

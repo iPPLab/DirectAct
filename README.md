@@ -3,7 +3,7 @@
 <h1>DirectAct</h1>
 <h3>Action Experts Can Just Predict the Action Chunk without Denoising</h3>
 <p>One expert call per action chunk. No noise sampling, integration or teacher distillation.</p>
-<p><!-- paper-nav --><a href="https://arxiv.org/abs/2612.29037">Paper</a> · <!-- /paper-nav --><a href="https://huggingface.co/yuanhao-guo/DirectAct">Checkpoints</a> · <a href="multiroute/README.md">Multi-route study</a> · <a href="#results">Results</a> · <a href="docs/METHOD.md">Method</a> · <a href="docs/DEMO.md">Robot demos</a> · <a href="#get-started">Get started</a> · <a href="docs/README.md">Docs</a> · <a href="README_zh.md">中文</a></p>
+<p><!-- paper-nav --><a href="https://arxiv.org/abs/2612.29037">Paper</a> · <!-- /paper-nav --><a href="https://huggingface.co/ipplab/DirectAct">Checkpoints</a> · <a href="https://huggingface.co/datasets/ipplab/DirectAct-MultiRoute">Dataset</a> · <a href="multiroute/README.md">Multi-route study</a> · <a href="#results">Results</a> · <a href="docs/METHOD.md">Method</a> · <a href="docs/DEMO.md">Robot demos</a> · <a href="#get-started">Get started</a> · <a href="docs/README.md">Docs</a> · <a href="README_zh.md">中文</a></p>
 <a href="https://github.com/iPPLab/DirectAct/actions/workflows/registry-checks.yml"><img src="https://github.com/iPPLab/DirectAct/actions/workflows/registry-checks.yml/badge.svg" alt="Registry and protocol checks"></a>
 
 </div>
@@ -106,7 +106,7 @@ python3 scripts/checkpoints.py bind fastwam_robotwin_directact --path ./models/r
 
 </details>
 
-Main configurations cover four methods on RoboTwin and LIBERO, plus FlowMatching and DirectAct on Franka. [14 published checkpoints](https://huggingface.co/yuanhao-guo/DirectAct). [Model index](docs/CHECKPOINTS.md) · [Release status](docs/RELEASE_STATUS.md) · [Reproducibility](docs/REPRODUCIBILITY.md) · [Troubleshooting](docs/TROUBLESHOOTING.md)
+Main configurations cover four methods on RoboTwin and LIBERO, plus FlowMatching and DirectAct on Franka. [14 published checkpoints](https://huggingface.co/ipplab/DirectAct). [Model index](docs/CHECKPOINTS.md) · [Release status](docs/RELEASE_STATUS.md) · [Reproducibility](docs/REPRODUCIBILITY.md) · [Troubleshooting](docs/TROUBLESHOOTING.md)
 
 <!-- publication-links:start -->
 [Project](https://github.com/iPPLab/DirectAct) · [Paper](https://arxiv.org/abs/2612.29037) · [Citation](CITATION.md)

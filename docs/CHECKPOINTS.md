@@ -17,7 +17,7 @@ One default configuration per method and setting. All ten defaults have publishe
 
 ## Selected publication
 
-[Hugging Face model collection](https://huggingface.co/yuanhao-guo/DirectAct) · [Pinned manifest](../configs/public_checkpoints.json)
+[Hugging Face model collection](https://huggingface.co/ipplab/DirectAct) · [Pinned manifest](../configs/public_checkpoints.json)
 
 The downloader selects by benchmark, method and loss. It verifies the inventory against a pinned digest and hashes every parameter file before reporting success. The bundled recipes select the main results, including Huber for RoboTwin DirectAct and LIBERO Endpoint FM. To download an alternate published objective, add `--loss mse` or `--loss huber` and use the corresponding configuration.
 

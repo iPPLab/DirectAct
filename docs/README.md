@@ -36,7 +36,7 @@ These commands only read metadata. They do not download weights or start trainin
 
 ## Current availability
 
-Code, recipes and protocol inspection are available. [Download the weights](https://huggingface.co/yuanhao-guo/DirectAct) or [recompute the five-task study](../multiroute/README.md). Backend installation and full execution checks for the reorganized repository are tracked in [release status](RELEASE_STATUS.md); a recipe preview is not a completed reproduction.
+Code, recipes and protocol inspection are available. [Download the weights](https://huggingface.co/ipplab/DirectAct) or [recompute the five-task study](../multiroute/README.md). Backend installation and full execution checks for the reorganized repository are tracked in [release status](RELEASE_STATUS.md); a recipe preview is not a completed reproduction.
 
 [Troubleshooting](TROUBLESHOOTING.md) · [Report an issue](https://github.com/iPPLab/DirectAct/issues/new/choose) · [Contribute](../CONTRIBUTING.md)
 

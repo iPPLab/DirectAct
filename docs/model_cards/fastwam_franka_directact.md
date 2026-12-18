@@ -17,4 +17,4 @@
 
 Initializer: `original_wan22_interpolated_action`; not an embodied-pretrained policy. Match observation processing, normalizers and action convention when using this export. Do not pad to another benchmark's action dimension.
 
-Local binding: `checkpoints/franka/directact`. [Download weights](https://huggingface.co/yuanhao-guo/DirectAct/tree/4627dac8d5f437a36416282f2f420e20034f25f3/franka/directact) · [Verify locally](../CHECKPOINTS.md#selected-publication). An inference export does not include the optimizer and sampler state required to resume training.
+Local binding: `checkpoints/franka/directact`. [Download weights](https://huggingface.co/ipplab/DirectAct/tree/4627dac8d5f437a36416282f2f420e20034f25f3/franka/directact) · [Verify locally](../CHECKPOINTS.md#selected-publication). An inference export does not include the optimizer and sampler state required to resume training.

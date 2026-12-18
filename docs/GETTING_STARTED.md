@@ -46,7 +46,7 @@ Install either backend using its pinned uv project; see [environment setup](../e
 
 ### External assets
 
-[Download and verify a checkpoint](CHECKPOINTS.md#selected-publication) from the [14 published inference exports](https://huggingface.co/yuanhao-guo/DirectAct). The [pinned manifest](../configs/public_checkpoints.json) maps the ten default recipes to the corresponding weights. The five-task multi-route policies are separate.
+[Download and verify a checkpoint](CHECKPOINTS.md#selected-publication) from the [14 published inference exports](https://huggingface.co/ipplab/DirectAct). The [pinned manifest](../configs/public_checkpoints.json) maps the ten default recipes to the corresponding weights. The five-task multi-route policies are separate.
 
 Full-policy inference also requires the matching normalization statistics and backend assets, including the Wan VAE for Fast-WAM or the PaliGemma tokenizer for the VLA. See [asset requirements](../configs/assets.json) and follow upstream access terms. If you already have local parameters, bind the corresponding folder and check the inventory.
 

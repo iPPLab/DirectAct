@@ -2,7 +2,17 @@
 
 # DirectAct Multi-Route data
 
-The repository includes the **indices, example replays and outcomes**. Raw trajectories, model inputs and simulator state are separate assets. Training and re-simulation require those assets. The benchmark checkpoint collection contains no five-task policies.
+The repository includes the **indices, example replays and outcomes**. [DirectAct Multi-Route on Hugging Face](https://huggingface.co/datasets/ipplab/DirectAct-MultiRoute) provides 6,000 training demonstrations, 50 validation demonstrations, text embeddings and 660 evaluation scenes. Re-simulation also requires the matching RoboTwin environment and assets. The benchmark checkpoint collection contains no five-task policies.
+
+## Download
+
+With `huggingface_hub` installed, download the public dataset (about 75 GiB) and verify its files. To preview the four CSV indices, add `--include "manifests/*"` to the download command and skip the full verification.
+
+```bash
+hf download ipplab/DirectAct-MultiRoute --repo-type dataset --revision e78c7a73a007a5c60b23a1117c9300981f2b3ea3 --local-dir ./directact-data
+(cd ./directact-data && sha256sum -c checksums.sha256)
+export ROOT="$PWD/directact-data"
+```
 
 ## Record layout
 
@@ -28,7 +38,7 @@ ROOT/
   contexts/<task>.npy
 ```
 
-Use [the native template](../configs/native/multiroute.template.yaml) with the [deployment variables](../docs/TRAINING.md#fast-wam) set on each worker. The [RoboTwin statistics](https://huggingface.co/yuanhao-guo/DirectAct/blob/4627dac8d5f437a36416282f2f420e20034f25f3/normalization/robotwin.json) are shared across all recipes. The native Fast-WAM configuration supplies the base initialization, frozen RoboTwin statistics, runtime and output path. The study uses the same task context for both routes. Each host batch must be even. Half of its examples start at the branch, half sample a uniform phase within a selected trajectory. Sampling is uniform over tasks, scenes within each task and selected demonstrations within a scene.
+Use [the native template](../configs/native/multiroute.template.yaml) with the [deployment variables](../docs/TRAINING.md#fast-wam) set on each worker. The [RoboTwin statistics](https://huggingface.co/ipplab/DirectAct/blob/4627dac8d5f437a36416282f2f420e20034f25f3/normalization/robotwin.json) are shared across all recipes. The native Fast-WAM configuration supplies the base initialization, frozen RoboTwin statistics, runtime and output path. The study uses the same task context for both routes. Each host batch must be even. Half of its examples start at the branch, half sample a uniform phase within a selected trajectory. Sampling is uniform over tasks, scenes within each task and selected demonstrations within a scene.
 
 ```bash
 python3 -m multiroute.study --recipe 4 --method directact --seed 42 > study.json

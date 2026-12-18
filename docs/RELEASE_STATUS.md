@@ -5,7 +5,7 @@ The source contains ten main configurations: four Fast-WAM/RoboTwin methods, fou
 ## Completed source preparation
 
 - [14 model exports](CHECKPOINTS.md) at a pinned Hugging Face revision. Main recipe IDs resolve to ten defaults.
-- [Multi-route metadata](../multiroute/README.md) includes the training and validation indices, logged outcomes and CPU analysis. Raw trajectories and simulator restoration assets are outside this source release.
+- [Multi-route metadata](../multiroute/README.md) includes the training and validation indices, logged outcomes and CPU analysis. [Download the demonstrations and evaluation scenes](https://huggingface.co/datasets/ipplab/DirectAct-MultiRoute) from Hugging Face. Simulator assets are distributed separately.
 
 - Separate, relative-path uv environments and rebuilt lockfiles; clean CPU installations of both backends.
 - MIT license for project contributions, retained upstream licenses, and pinned public FastWAM-JAX provenance for the earlier ports.

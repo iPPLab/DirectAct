@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "hf_repository": "yuanhao-guo/DirectAct",
+  "hf_repository": "ipplab/DirectAct",
   "status": "uploaded_content_verified",
   "download_revision": "4627dac8d5f437a36416282f2f420e20034f25f3",
   "total_weight_bytes": 106855083596,

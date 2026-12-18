@@ -6,7 +6,7 @@
 
 ## All five tasks
 
-[Success by task, domain and recipe](RESULTS.md) · [Data format and sampling](DATASET.md) · [Raw trial outcomes](results/main.csv)
+[Success by task, domain and recipe](RESULTS.md) · [Download dataset](https://huggingface.co/datasets/ipplab/DirectAct-MultiRoute) · [Data format and sampling](DATASET.md) · [Raw trial outcomes](results/main.csv)
 
 ![Five expert replays, with mean commands in the center](media/routes.webp)
 
