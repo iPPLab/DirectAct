@@ -112,6 +112,14 @@ Main configurations cover four methods on RoboTwin and LIBERO, plus FlowMatching
 [Project](https://github.com/iPPLab/DirectAct) · [Paper](https://arxiv.org/abs/2612.29037) · [Citation](CITATION.md)
 <!-- publication-links:end -->
 
-## Paper and credits
+## Credits and license
 
-Built on Fast-WAM, Wan, OpenPI, PaliGemma, RoboTwin, LIBERO, and MeanFlow. [Third-party notices](THIRD_PARTY_NOTICES.md) · [Contributing](CONTRIBUTING.md). [MIT license](LICENSE) for project contributions; third-party code and model assets retain their original terms.
+Built on [FastWAM-JAX](https://github.com/iPPLab/FastWAM-JAX), Fast-WAM, Wan, OpenPI, PaliGemma, RoboTwin, LIBERO, and MeanFlow.
+
+[Third-party notices](THIRD_PARTY_NOTICES.md) · [Contributing](CONTRIBUTING.md) · [MIT license](LICENSE)
+
+Third-party code and model assets retain their original terms.
+
+## Acknowledgments
+
+This research was supported in part with Cloud TPUs from Google's [TPU Research Cloud (TRC)](https://sites.research.google/trc/about/).
